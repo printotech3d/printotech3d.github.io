@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <path d="M32 8L52 19.5V20L32 31.5L12 20V19.5L32 8Z" fill="#FFB340" />
+  <path d="M12 20L32 31.5V52.5L12 41V20Z" fill="#FF9500" />
+  <path d="M32 31.5L52 20V41L32 52.5V31.5Z" fill="#F08200" />
+  <path
+    d="M32 8L52 19.5V41L32 52.5L12 41V19.5L32 8Z"
+    stroke="#0A0A0A"
+    stroke-width="1.75"
+    stroke-linejoin="round"
+    fill="none"
+  />
+  <path d="M12 20L32 31.5L52 20" stroke="#0A0A0A" stroke-width="1.5" stroke-linejoin="round" />
+  <path d="M32 31.5V52.5" stroke="#0A0A0A" stroke-width="1.5" />
+</svg>
